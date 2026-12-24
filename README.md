@@ -1,14 +1,16 @@
-# Christmas Snowman
+# Boneco de Neve de Natal
 
-A snowman with falling snow and a "Feliz Natal" (Merry Christmas) title, built with HTML and CSS only. No images, no JavaScript.
+Projeto criado para um vídeo do especial de Natal do Instagram [@kaibara.dev](https://www.instagram.com/kaibara.dev/).
 
-## Run it
+É um boneco de neve com neve caindo e a frase "Feliz Natal", feito só com HTML e CSS, sem imagens e sem JavaScript.
 
-Clone the repository and open `index.html` in your browser.
+## Como ver
 
-## How it works
+Clone o repositório e abra o `index.html` no navegador.
 
-- Every shape is a `div` or `span` styled with `border-radius` and gradients.
-- The carrot nose is a triangle made with CSS borders.
-- Sizes use `cqw` units, so the 9:16 scene scales with the window.
-- The snow is two layers of radial gradients animated at different speeds.
+## Como funciona
+
+- Cada forma é uma `div` ou `span` estilizada com `border-radius` e gradientes.
+- O nariz de cenoura é um triângulo feito com bordas CSS.
+- Os tamanhos usam a unidade `cqw`, então a cena 9:16 acompanha o tamanho da janela.
+- A neve são duas camadas de gradientes radiais animadas em velocidades diferentes.
